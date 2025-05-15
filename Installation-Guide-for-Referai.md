@@ -1,5 +1,3 @@
-# Installation Guide for *referai*
-
 ## 0. Prerequisites
 Before you begin, make sure the following are installed on your system:
 - [Node.js](https://nodejs.org/es) (Recommended version 22.x or higher)
